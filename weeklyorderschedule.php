@@ -36,7 +36,7 @@ class Weeklyorderschedule extends Module
     {
         $this->name = 'weeklyorderschedule';
         $this->tab = 'checkout';
-        $this->version = '1.1.9';
+        $this->version = '1.1.11';
         $this->author = 'dewwwe';
         $this->need_instance = 0;
 
